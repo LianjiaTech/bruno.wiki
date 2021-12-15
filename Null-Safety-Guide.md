@@ -1,4 +1,4 @@
-开源社区的开发者们好，Bruno自12月10日上线以后，迁移空安全（null-safe）呼声较高，为了不阻碍开发者在健全空安全下使用bruno，由于Bruno组件较多体量较大，我们特邀请社区开发者一起参与bruno空安全迁移。
+开源社区的开发者们好，Bruno自12月10日上线以来，迁移空安全（null-safe）呼声较高，为了不阻碍开发者在健全空安全下使用bruno，由于Bruno组件较多体量较大，我们特邀请社区开发者一起参与bruno空安全迁移。
 
 在你决定参与迁移空安全前，请先阅读 [空安全](https://dart.cn/null-safety) 相关，并且掌握 [常见问题](https://dart.cn/null-safety/faq) 的解法，然后参照 [迁移步骤](https://dart.cn/null-safety/unsound-null-safety) 开始迁移
 
