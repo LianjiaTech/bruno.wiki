@@ -1,6 +1,6 @@
-开源社区的开发者们好，Bruno自12月10日上线以来，迁移空安全（null-safe）呼声较高，为了不阻碍开发者在健全空安全下使用bruno，由于Bruno组件较多体量较大，我们特邀请社区开发者一起参与bruno空安全迁移。
+Hello ，各位 Flutter 开发者，Bruno 自 12 月 10 日上线后，迁移空安全（null-safe）是大家非常关注的一个问题。由于 Bruno 组件多，体量大，空安全的适配适配可能需要很多时间。所以我们发起空安全迁移项目，我们任然会全力进行空安全的适配，但是也期望更多的人能加入到我们，成为项目的一员。
 
-在你决定参与迁移空安全前，请先阅读 [空安全](https://dart.cn/null-safety) 相关，并且掌握 [常见问题](https://dart.cn/null-safety/faq) 的解法，然后参照 [迁移步骤](https://dart.cn/null-safety/unsound-null-safety) 开始迁移
+在你决定参与迁移空安全前，请先阅读 [空安全](https://dart.cn/null-safety) 相关文档，并且掌握 [常见问题](https://dart.cn/null-safety/faq) 的解法，然后参照 [迁移步骤](https://dart.cn/null-safety/unsound-null-safety) 开始迁移。
 
 由于是多人协作，我们采用非健全模式逐步迁移，还请确定没有将其它未迁移的部分打开。
 
