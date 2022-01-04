@@ -68,7 +68,7 @@ main() {
 
 
 
-代码迁移完成后，也请务必确保编辑运行正常后提交Pull request<br>
-为了更好的同步迁移进度避免提交重复，我们创建了[Project](https://github.com/LianjiaTech/bruno/projects/1)<br>
+代码迁移完成后，也请务必确保编辑运行正常后提交 Pull request<br>
+为了更好的同步迁移进度避免提交重复，我们创建了 [Project](https://github.com/LianjiaTech/bruno/projects/1)<br>
 为了保证review质量，我们建议按类别迁移，**请确保一次提交仅包含一个类别**
 当你开始迁移时，将 Project 中的卡片**关联上你的提交并实时同步状态（拖拽到相应进度下）**
